@@ -1,0 +1,19 @@
+{
+  "name": "aoc2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.19.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "prettier": "^3.10.2"
+  }
+}
