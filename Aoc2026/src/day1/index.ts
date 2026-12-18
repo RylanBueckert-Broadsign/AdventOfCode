@@ -1,10 +1,8 @@
-﻿import { readFile } from "node:fs/promises";
+﻿import { readFileAsLines } from "@/utils/file";
 
 export async function day1() {
   console.log("Day 1:");
-  const input = await readFile(new URL("./input.txt", import.meta.url), "utf8");
-
-  const lines = input.trim().split(/\r?\n/);
+  const lines = await readFileAsLines(new URL("./input.txt", import.meta.url));
   const ids = lines.map((line) => Number.parseInt(line));
 
   const counts = new Map<number, number>();
