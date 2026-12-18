@@ -1,8 +1,8 @@
-﻿import { readFileAsLines } from "@/utils/file";
+﻿import { readFileAsLines } from '@/utils/file';
 
 export async function day1() {
-  console.log("Day 1:");
-  const lines = await readFileAsLines(new URL("./input.txt", import.meta.url));
+  console.log('Day 1:');
+  const lines = await readFileAsLines(new URL('./input.txt', import.meta.url));
   const ids = lines.map((line) => Number.parseInt(line));
 
   const counts = new Map<number, number>();
@@ -11,11 +11,11 @@ export async function day1() {
   }
 
   // Part 1
-  console.log("Part 1:");
+  console.log('Part 1:');
   console.log(getResult(counts, ([, countA], [, countB]) => countB - countA));
 
   // Part 1
-  console.log("Part 2:");
+  console.log('Part 2:');
   console.log(getResult(counts, ([, countA], [, countB]) => countA - countB));
 }
 
